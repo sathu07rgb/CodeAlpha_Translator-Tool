@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Language Translator - Python GUI Application</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="nav-brand">
+                <h1>🌍 Universal Language Translator</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#download">Download</a>
+                <a href="#usage">Usage</a>
+                <a href="https://github.com/yourusername/language-translator" target="_blank">GitHub</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Translate Between 100+ Languages Instantly</h2>
+                    <p>A powerful Python desktop application with modern GUI and command-line interface, powered by Google Translate API.</p>
+                    <div class="hero-buttons">
+                        <a href="#download" class="btn btn-primary">Download Now</a>
+                        <a href="https://github.com/yourusername/language-translator" class="btn btn-secondary" target="_blank">View on GitHub</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/translator-preview.png" alt="Language Translator Preview" class="app-screenshot">
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>100+ Languages</h3>
+                        <p>Support for all major world languages including English, Spanish, French, German, Chinese, Japanese, Arabic, and many more.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🖥️</div>
+                        <h3>Modern GUI</h3>
+                        <p>Clean, intuitive interface built with tkinter. Easy-to-use design with responsive layout and modern styling.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <h3>Auto Detection</h3>
+                        <p>Automatically detects the source language with confidence scoring. No need to manually select input language.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Real-time Translation</h3>
+                        <p>Fast, accurate translations powered by Google Translate API. Background processing prevents UI freezing.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔄</div>
+                        <h3>Language Swapping</h3>
+                        <p>Quick swap between source and target languages with a single click. Streamlines bidirectional translation.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📋</div>
+                        <h3>Copy to Clipboard</h3>
+                        <p>One-click copying of translations to clipboard. Seamless integration with other applications.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💻</div>
+                        <h3>Console Mode</h3>
+                        <p>Command-line interface for terminal users and automation. Perfect for scripts and batch processing.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔧</div>
+                        <h3>Programmatic API</h3>
+                        <p>Use the translator in your own Python projects. Batch translation and language detection capabilities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="download" class="download">
+            <div class="container">
+                <h2>Download & Installation</h2>
+                <div class="download-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Download Source Code</h3>
+                            <p>Clone or download the repository from GitHub</p>
+                            <div class="code-block">
+                                <code>git clone https://github.com/yourusername/language-translator.git</code>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Install Dependencies</h3>
+                            <p>Install required Python packages</p>
+                            <div class="code-block">
+                                <code>pip install -r requirements.txt</code>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Run the Application</h3>
+                            <p>Start the GUI or console version</p>
+                            <div class="code-block">
+                                <code>python translator.py</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="requirements">
+                    <h3>System Requirements</h3>
+                    <ul>
+                        <li>Python 3.7 or higher</li>
+                        <li>Internet connection (for Google Translate API)</li>
+                        <li>Windows, macOS, or Linux</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="usage" class="usage">
+            <div class="container">
+                <h2>How to Use</h2>
+                <div class="usage-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-button active" onclick="showTab('gui')">GUI Mode</button>
+                        <button class="tab-button" onclick="showTab('console')">Console Mode</button>
+                        <button class="tab-button" onclick="showTab('api')">API Usage</button>
+                    </div>
+
+                    <div id="gui" class="tab-content active">
+                        <div class="usage-content">
+                            <ol>
+                                <li>Launch the application by running <code>python translator.py</code></li>
+                                <li>Select source and target languages from dropdown menus</li>
+                                <li>Enter text in the input area</li>
+                                <li>Click "Translate" or press Ctrl+Enter</li>
+                                <li>Use additional features like language detection and clipboard copying</li>
+                            </ol>
+                            <img src="images/gui-usage.gif" alt="GUI Usage Demo" class="usage-demo">
+                        </div>
+                    </div>
+
+                    <div id="console" class="tab-content">
+                        <div class="usage-content">
+                            <p>For command-line usage:</p>
+                            <div class="code-block">
+                                <code>python translator.py --console</code>
+                            </div>
+                            <p>Then follow the interactive prompts to translate text.</p>
+                        </div>
+                    </div>
+
+                    <div id="api" class="tab-content">
+                        <div class="usage-content">
+                            <div class="code-block">
+<code>from translator import EnhancedTranslator
+
+# Initialize translator
+translator = EnhancedTranslator()
+
+# Simple translation
+result = translator.translate_text("Hello world", target_lang='es')
+print(result['translated_text'])  # "Hola mundo"
+
+# Language detection
+detection = translator.detect_language("Bonjour le monde")
+print(detection['language_name'])  # "French"</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="languages">
+            <div class="container">
+                <h2>Supported Languages</h2>
+                <p>The translator supports all languages available in Google Translate:</p>
+                <div class="language-grid">
+                    <div class="language-category">
+                        <h4>Major Languages</h4>
+                        <ul>
+                            <li>English, Spanish, French, German</li>
+                            <li>Chinese (Simplified & Traditional)</li>
+                            <li>Japanese, Korean, Arabic</li>
+                            <li>Hindi, Portuguese, Italian</li>
+                            <li>Russian, Dutch, Polish</li>
+                        </ul>
+                    </div>
+                    <div class="language-category">
+                        <h4>European Languages</h4>
+                        <ul>
+                            <li>Norwegian, Swedish, Danish</li>
+                            <li>Finnish, Greek, Czech</li>
+                            <li>Hungarian, Romanian, Bulgarian</li>
+                            <li>Croatian, Serbian, Slovak</li>
+                        </ul>
+                    </div>
+                    <div class="language-category">
+                        <h4>Asian Languages</h4>
+                        <ul>
+                            <li>Thai, Vietnamese, Malay</li>
+                            <li>Indonesian, Filipino, Urdu</li>
+                            <li>Bengali, Tamil, Telugu</li>
+                            <li>Gujarati, Punjabi, Marathi</li>
+                        </ul>
+                    </div>
+                    <div class="language-category">
+                        <h4>African Languages</h4>
+                        <ul>
+                            <li>Swahili, Yoruba, Zulu</li>
+                            <li>Afrikaans, Amharic, Igbo</li>
+                            <li>Hausa, Somali, Xhosa</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="language-note">And 50+ more languages including regional variants and less common languages!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Universal Language Translator</h4>
+                    <p>Open-source Python application for translating between 100+ languages.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="https://github.com/yourusername/language-translator">GitHub Repository</a></li>
+                        <li><a href="https://github.com/yourusername/language-translator/issues">Report Issues</a></li>
+                        <li><a href="https://github.com/yourusername/language-translator/blob/main/LICENSE">License</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>For support and questions, please use the GitHub Issues page.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Language Translator Project. Licensed under MIT License.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
